@@ -11,4 +11,6 @@ function validarCita(cita,existentes,ahora){
  if(existentes.some(x=>x.fecha===cita.fecha&&x.hora===cita.hora&&x.departamento===cita.departamento))return {ok:false,error:'Ese departamento ya tiene una cita en la fecha y hora seleccionadas.'};
  return {ok:true,valor:{nombre,fecha:cita.fecha,hora:cita.hora,departamento:cita.departamento}};
 }
-return {validarCita};});
+function validarMensaje(m){const remitente=String(m.remitente||'').trim();const mensaje=String(m.mensaje||'').trim();if(remitente.length<2)return {ok:false,error:'Indica quién se comunica.'};if(mensaje.length<5)return {ok:false,error:'Escribe un mensaje de al menos 5 caracteres.'};if(!['Llamada','Correo','Mensajería'].includes(m.canal))return {ok:false,error:'Canal inválido.'};return {ok:true,valor:{remitente,mensaje,canal:m.canal,estado:'Pendiente'}};}
+function cambiarEstado(m){return {...m,estado:m.estado==='Pendiente'?'Atendido':'Pendiente'};}
+return {validarCita,validarMensaje,cambiarEstado};});

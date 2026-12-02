@@ -1,0 +1,16 @@
+✔ RF1: permite cita completa futura (1.155394ms)
+✔ RF2: rechaza nombre vacío (0.177804ms)
+✔ RF3: rechaza duplicidad de departamento, fecha y hora (0.253065ms)
+✔ RF4: rechaza fecha anterior (0.184384ms)
+✔ RF5: permite otra cita simultánea en otro departamento (0.257822ms)
+✔ RF6: valida comunicación sin mensaje (0.265323ms)
+✔ RF7: registra comunicación pendiente (0.171305ms)
+✔ RF8: cambia a atendido (0.157363ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 112.739116
